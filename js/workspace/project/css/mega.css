@@ -1,0 +1,322 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+header {
+  width: 1417px;
+  height: 91px;
+  border: 1px solid blue;
+  background-color: black;
+}
+
+.headcontainer {
+  width: 1100px;
+  height: 91px;
+  border: 1px solid red;
+  margin: 0px auto;
+  font-size: 11px;
+  color: white;
+}
+
+.header1 {
+  width: 1100px;
+  height: 45.5px;
+  border: 1px solid white;
+  display: flex;
+  justify-content: space-between;
+}
+
+.imagemenu1 {
+  width: 74px;
+  height: 45.5px;
+  border: 1px solid yellow;
+  display:flex; 
+}
+
+.imagemenu2 {
+  border: 1px solid yellow;
+  width: 74px;
+  height: 45.5px;
+  display:flex;
+}
+
+.header2 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.totalmenu {
+  border: 1px solid salmon;
+  width: 1020px;
+  height: 45.5px;
+  display:flex;
+  justify-content: space-between;
+  
+}
+
+.image1 {
+  border: 1px solid white;
+  width: 37px;
+  height: 45.5px;
+}
+
+.image2 {
+  border: 1px solid white;
+  width: 37px;
+  height: 45.5px;
+}
+
+.image3 {
+  border: 1px solid white;
+  width: 37px;
+  height: 45.5px;
+}
+
+.image4 {
+  border: 1px solid white;
+  width: 37px;
+  height: 45.5px;
+}
+
+.leftmenu {
+  border: 1px solid blue;
+  width:400px;
+  display: flex;
+  justify-content: space-around;  
+  font-size: 15px;
+  align-items: center;
+}
+
+.rightmenu {
+  border: 1px solid blue;
+  width:400px;
+  display: flex;
+  justify-content: space-around;
+  font-size: 15px;
+  align-items: center;
+  
+}
+
+
+
+
+.items1 {
+}
+
+.items2 {
+}
+
+ul {
+  list-style-type: none;
+  display: flex;
+  gap: 15px;
+}
+
+.section1 {
+  width: 1417px;
+  height: 830px;
+  border: 1px solid red;
+  display:flex;
+  background-color: black;
+  
+}
+
+.section2 {
+  width: 1417px;
+  height: 844px;
+  border: 1px solid yellow;
+}
+
+.section3 {
+  width: 1417px;
+  height: 840px;
+  border: 1px solid greenyellow;
+}
+
+.section4 {
+  width: 1417px;
+  height: 640px;
+  border: 1px solid orange;
+}
+
+.footer {
+  width: 1417px;
+  height: 410px;
+  border: 1px solid black;
+}
+
+
+
+.maincontainer1 {
+  width: 1100px;
+  height: 660px;
+  border: 1px solid black;
+  margin: 100px auto 90px;
+  
+}
+
+.firstmain {
+  width: 1100px;
+  height: 70px; 
+  border: 1px solid blue ;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  
+}
+
+.boxcontainer {
+  width:580px;
+  height:70px;
+  border: 1px solid black;
+  display:flex;
+  justify-content: space-between;
+  
+}
+
+.boxoffice{
+   width: 69px;
+  height: 24.7px; 
+  border: 1px solid orange;
+  margin-top: 20px;
+  font-size: 13px;
+  color:white;
+}
+
+.more{
+  width: 100px ;
+  height: 20px; 
+  border: 1px solid red;
+  margin-top: 20px;
+  font-size: 10px;
+  color:white;
+}
+.secondmain {
+
+ width: 1100px;
+ height: 400px;
+ border: 1px solid black;
+
+}
+
+.image{
+ width: 1100px;
+ height: 400px;
+ border: 1px solid brown;
+ display: flex;
+ 
+}
+
+.mainimage1{
+ width: 245px;
+ height: 400px;
+ border: 1px solid yellow;
+ margin-right: 40px;
+ 
+}
+
+.mainimage2{
+ width: 245px;
+ height: 400px;
+ border: 1px solid green;
+ margin-right: 40px;
+}
+
+.mainimage3{
+ width: 245px;
+ height: 400px;
+ border: 1px solid blue;
+ margin-right: 40px;
+}
+
+.mainimage4{
+ width: 245px;
+ height: 400px;
+ border: 1px solid red;
+  
+}
+
+
+.likebook1 {
+  width:245px;
+  height:41px;
+  border: 1px solid black;
+  display:flex;
+}
+
+.likebook2 {
+  width:245px;
+  height:41px;
+  border: 1px solid black;
+  display:flex;
+}
+
+.likebook3 {
+  width:245px;
+  height:41px;
+  border: 1px solid black;
+  display:flex;
+}
+
+.likeboo4 {
+  width:245px;
+  height:41px;
+  border: 1px solid black;
+  display:flex;
+}
+
+.a {
+
+  width: 245px;
+  height: 352px;
+  border: 1px solid red;
+  
+}
+.a > img {
+    height: 352px;
+    width: 245px;
+}
+
+.b {
+  width: 245px;
+  height: 352px;
+  border: 1px solid red;
+
+
+}
+.b > img{
+   height: 352px;
+   width: 245px;
+}
+
+.c{
+  width: 245px;
+  height: 352px;
+  border: 1px solid red;
+}
+
+.c > img{
+   height: 352px;
+   width: 245px;
+}
+
+.d {
+  width: 245px;
+  height: 352px;
+  border: 1px solid red;
+}
+
+.d > img{
+   height: 352px;
+   width: 245px;
+}
+
+.thirdmain{
+  height: 110px;
+  width: 1100px;
+  border: 1px solid red; 
+  
+}
+

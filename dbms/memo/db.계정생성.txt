@@ -1,0 +1,46 @@
+cmd -> sql plus -> sys as sysdba
+
+
+
+
+sys as sysdba 
+
+sys(가장 높은 권한을 가진 슈퍼 관리자)  as sysdba (dba=관리자) 
+
+관리자 권한으로 접속하겠다 
+
+
+
+계정 생성 및 비밀번호 생성  
+
+create user idetified by 비밀번호 ; 
+
+
+conn 계정명 
+ 
+계정명으로 로그인 하겠다 (but, 권한이 없어서 로그인조차 불가능하다)
+
+
+ show user ; 계정확인 
+
+로그인 실패 시 다시 로그인 해야한다
+
+
+로그인 권한 부여 
+grant create session,connect,resource to kdt; 
+
+CREATE SESSION은 이미 만들어진 계정이 '로그인만' 할 수 있게 해주는 열쇠입니다.
+
+connect = -- 접속 권한 묶음을 줄게
+resource = 일할 수 있는 자원 (구경이외에도 값 저장등이 가능함)
+-> 보안상 resource 권한은 잘 주지 않음 
+
+
+conn kdt/1234;
+
+show user; 
+
+접속완료 
+
+
+ 
